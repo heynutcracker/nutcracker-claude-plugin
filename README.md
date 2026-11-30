@@ -1,14 +1,14 @@
 # Nutcracker for Claude
 
-[Nutcracker](https://heynutcracker.com) is a creative copilot for marketing and brand teams. This plugin connects Claude to it, so you can brief Nutcracker from a Claude chat: strategy, ideas, copy, naming, research with every source linked, presentations and storyboards, all filed in your brand's space.
+[Nutcracker](https://heynutcracker.com) is a creative copilot for marketing and brand teams. This plugin connects Claude to it, so you can brief Nutcracker from a Claude chat: strategy, ideas, copy, naming, research with every source linked and presentations, all filed in your brand's space.
 
 ## What you get
 
 - Start a task in a space and follow it until it is done.
-- Read, edit, share and export the docs, presentations and storyboards it makes.
+- Read, edit, share and export the docs and presentations it makes.
 - Upload files and brand material the space keeps for every chat.
 
-This connection makes no pictures, clips or sound. A task writes each one as a card with its price, and you run the ones you want in the Nutcracker app.
+Tasks started here make no pictures, clips or sound and write no prompts for them: they put a visual idea in words.
 
 ## Install
 

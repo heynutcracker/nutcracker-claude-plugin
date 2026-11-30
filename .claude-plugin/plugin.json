@@ -1,7 +1,7 @@
 {
   "name": "nutcracker",
-  "version": "1.0.0",
-  "description": "Brief Nutcracker from Claude: strategy, ideas, copy, research-backed docs, presentations and storyboards, filed in your brand's space.",
+  "version": "1.0.1",
+  "description": "Brief Nutcracker from Claude: strategy, ideas, copy, naming, research-backed docs and presentations, filed in your brand's space.",
   "author": {
     "name": "Nutcracker",
     "url": "https://heynutcracker.com"
@@ -21,7 +21,6 @@
     "strategy",
     "copywriting",
     "presentations",
-    "storyboards",
     "mcp"
   ]
 }
