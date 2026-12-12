@@ -12,7 +12,7 @@
       "name": "nutcracker",
       "source": "./",
       "description": "Brief Nutcracker from Claude: strategy, ideas, copy, naming, research-backed docs and presentations, filed in your brand's space.",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   ]
 }

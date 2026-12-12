@@ -1,6 +1,6 @@
 {
   "name": "nutcracker",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Brief Nutcracker from Claude: strategy, ideas, copy, naming, research-backed docs and presentations, filed in your brand's space.",
   "author": {
     "name": "Nutcracker",
@@ -14,7 +14,12 @@
   "termsOfServiceUrl": "https://heynutcracker.com/terms",
   "documentationUrl": "https://heynutcracker.com/connect",
   "supportUrl": "mailto:support@heynutcracker.com",
-  "mcpServers": "./.mcp.json",
+  "mcpServers": {
+    "nutcracker": {
+      "type": "http",
+      "url": "https://heynutcracker.com/mcp/claude"
+    }
+  },
   "keywords": [
     "nutcracker",
     "marketing",
